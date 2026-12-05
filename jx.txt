@@ -1,2 +1,3 @@
 南昌频道,#genre#
 南昌新闻综合,https://www.nctv.net.cn/live/#/nctv1
+江西二套-都市频道,webview://https://www.jxntv.cn/live/#/jxtv2
