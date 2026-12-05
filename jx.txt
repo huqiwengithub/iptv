@@ -1,10 +1,7 @@
 江西频道,#genre#
-江西一套-江西卫视,webview://https://www.jxntv.cn/live/#/jxtv1
-
-江西二套-都市频道,webview://https://www.jxntv.cn/live/#/jxtv2
-
-江西三套-经济生活,webview://https://www.jxntv.cn/live/#/jxtv3
-
+江西一套-江西卫视,webview://https://www.jxntv.cn/live/#/jxtv1$今视
+江西二套-都市频道,webview://https://www.jxntv.cn/live/#/jxtv2$今视
+江西三套-经济生活,webview://https://www.jxntv.cn/live/#/jxtv3$今视
 江西四套-影视旅游,webview://https://www.jxntv.cn/live/#/jxtv4
 
 江西五套-公共农业,webview://https://www.jxntv.cn/live/#/jxtv5
