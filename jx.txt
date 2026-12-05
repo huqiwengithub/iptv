@@ -1,6 +1,2 @@
-江西频道,#genre#
-江西二套-都市频道,webview://https://www.jxntv.cn/live/#/jxtv2
 南昌频道,#genre#
-南昌一套-新闻综合频道,webview://https://www.nctv.net.cn/live/#/nctv1
-南昌二套-文旅频道,webview://https://www.nctv.net.cn/live/#/nctv2
-南昌三套-政法频道,webview://https://www.nctv.net.cn/live/#/nctv3
+南昌新闻综合,https://www.nctv.net.cn/live/#/nctv1
