@@ -1,0 +1,16 @@
+{
+	"urls": 
+	[
+	{"url": "http://www.饭太硬.net/tv","name": "饭太硬"},
+	{"url": "http://饭太硬.top/tv","name": "饭太硬备用"},
+	{"url": "http://www.y456y.com","name": "摸鱼-主1"},
+	{"url": "http://fish.y456y.com","name": "摸鱼-主2"},
+	{"url": "http://我不是.摸鱼儿.top","name": "摸鱼-备1"},
+	{"url": "http://我不是.小不点.com","name": "摸鱼-备2"},
+	{"url": "http://我不是.摸鱼儿.cc","name": "摸鱼-备3"},
+	{"url": "http://hb.小虎斑.site:25252/仅供测试/","name": "小虎斑"},
+	{"url": "https://9877.kstore.space/sun.json","name": "潇洒"},
+  {"url": "http://肥猫.net","name": "肥猫"},
+  {"url": "https://gh.202223.xyz/https://raw.githubusercontent.com/huqiwengithub/iptv/refs/heads/main/cr.json","name": "CR"}
+	]
+}
