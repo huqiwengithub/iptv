@@ -1,8 +1,8 @@
 {
 	"urls": [
-		{"url": "http://www.饭太硬.cc/tv","name":"饭太硬主"},
-		{"url": "http://fty.xxooo.cf/tv","name":"饭太硬备用1"},
-		{"url": "http://www.饭太硬.net/tv","name":"饭太硬备用2"},
+		{"url": "http://www.饭太硬.cc/tv","name":"饭太硬-主"},
+		{"url": "http://fty.xxooo.cf/tv","name":"饭太硬-备用1"},
+		{"url": "http://www.饭太硬.net/tv","name":"饭太硬-备用2"},
 		{"url": "http://www.y456y.com","name":"摸鱼-主1"},
 		{"url": "http://fish.y456y.com","name":"摸鱼-主2"},
 		{"url": "http://我不是.摸鱼儿.top","name":"摸鱼-备1"},
