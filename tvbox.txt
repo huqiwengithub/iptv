@@ -1,9 +1,9 @@
 { 
 	"storeHouse":
 	[
-    {"sourceName": "饭太硬","sourceUrl": "http://www.饭太硬.net/tv"},
-	{"sourceName": "摸鱼","sourceUrl": "http://www.y456y.com"},
-	{"sourceName": "王小二","sourceUrl": "http://new.王二小放牛娃.top"},
-	{"sourceName": "肥猫","sourceUrl": "http://肥猫.net/"}
+    {"sourceName": "自用","sourceUrl": "https://gh.202223.xyz/https://raw.githubusercontent.com/huqiwengithub/iptv/main/tvbox/zy.txt"},
+	{"sourceName": "摸鱼","sourceUrl": "https://gh.202223.xyz/https://raw.githubusercontent.com/huqiwengithub/iptv/main/tvbox/多多收集.txt"},
+	{"sourceName": "王小二","sourceUrl": "https://gh.202223.xyz/https://raw.githubusercontent.com/huqiwengithub/iptv/main/tvbox/肥猫收集.txt"},
+	{"sourceName": "肥猫","sourceUrl": "https://gh.202223.xyz/https://raw.githubusercontent.com/huqiwengithub/iptv/main/tvbox/饭太硬收集.txt"}
 	]
 }
