@@ -11,6 +11,6 @@
 	{"url": "http://hb.小虎斑.site:25252/仅供测试/","name": "小虎斑"},
 	{"url": "https://9877.kstore.space/sun.json","name": "潇洒"},
   {"url": "http://肥猫.net","name": "肥猫"},
-  {"url": "https://gh.202223.xyz/https://raw.githubusercontent.com/huqiwengithub/iptv/refs/heads/main/cr.json","name": "CR"}
+  {"url": "https://gh.202223.xyz/https://raw.githubusercontent.com/huqiwengithub/iptv/main/cr.json","name": "CR"}
 	]
 }
